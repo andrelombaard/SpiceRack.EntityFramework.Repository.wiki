@@ -1,1 +1,3 @@
-Welcome to the SpiceRack.EntityFramework.Repository wiki!
+# What is SpiceRack.EntityFramework.Repository
+
+SpiceRack.EntityFramework.Repository is a lightweight extension of EntityFramework
